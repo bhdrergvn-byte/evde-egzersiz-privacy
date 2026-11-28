@@ -120,15 +120,15 @@
       <h1>Movorit — Gizlilik Politikası</h1>
       <div class="meta">
         <strong>Uygulama:</strong> Movorit (Türkiye: <em>Movorit: Evde Egzersiz</em> &bull; Uluslararası: <em>Movorit: Home Workouts</em>)<br>
-        <strong>Paket Kimliği:</strong> <code>com.bhdrergvn.evdeegzersiz</code> &bull;
+        <strong>Paket / Bundle Kimliği:</strong> <code>com.bhdrergvn.evdeegzersiz</code> &bull;
         <strong>Geliştirici / Yayıncı:</strong> BLS Digital &bull;
-        <strong>Son Güncelleme:</strong> 22 Ekim 2026<br>
+        <strong>Son Güncelleme:</strong> 28 Kasım 2026<br>
         <strong>İletişim:</strong> bhdrergvn@gmail.com
       </div>
     </header>
 
     <div class="highlight-card">
-      <p>Özet Veri Yaklaşımı: Movorit'in temel egzersiz özellikleri (antrenman akışları, sayaçlar, 2D animasyonlar) internet bağlantısı olmadan çevrimdışı çalışabilir. Antrenman ve profil verileriniz hiçbir harici sunucuya aktarılmaz; yalnızca cihazınızda yerel olarak saklanır. Ücretsiz sürümde reklam sunumu (Google AdMob), rıza yönetimi (Google UMP) ve mağaza lisans doğrulaması (Google Play Faturalandırma) amacıyla teknik ağ verileri işlenmektedir. Premium sürümde tüm reklamlar tamamen devre dışıdır.</p>
+      <p>Özet Veri Yaklaşımı: Movorit'in temel egzersiz özellikleri (antrenman akışları, sayaçlar, 2D animasyonlar) internet bağlantısı olmadan çevrimdışı çalışabilir. Antrenman, meydan okuma, beceri yolu, kişisel rekor, özel antrenman şablonları ve profil verileriniz hiçbir harici geliştirici sunucusuna aktarılmaz; yalnızca kendi cihazınızda yerel olarak saklanır. Ücretsiz sürümde reklam sunumu (Google AdMob / iOS SKAdNetwork), rıza yönetimi (Google UMP) ve mağaza lisans doğrulaması (Google Play Faturalandırma ve Apple App Store StoreKit) amacıyla üçüncü taraf mağaza/reklam SDK'ları teknik ağ verileri işleyebilir. Premium sürümde tüm reklamlar tamamen devre dışıdır.</p>
     </div>
 
     <h2>1. Giriş ve Genel Bakış</h2>
@@ -144,29 +144,30 @@
       <li><strong>Antrenman Geçmişi:</strong> Tamamlanan antrenmanların tarihi, antrenman kimliği ve toplam tamamlanma süresi.</li>
       <li><strong>Hatırlatıcı Tercihleri:</strong> Günlük antrenman hatırlatıcısının aktif olup olmadığı ve seçilen saat/dakika.</li>
       <li><strong>Reklam Sıklık Sınırı:</strong> Günlük maksimum 1 tam ekran reklam sınırının korunması için son gösterim zamanı yerel olarak tutulur.</li>
-      <li><strong>Özel Haftalık Plan:</strong> Kullanıcının isteğe bağlı olarak özelleştirdiği haftalık antrenman günleri.</li>
-      <li><strong>Lisans Önbelleği:</strong> Google Play üzerinden edinilen Premium lisans durumunun yerel teyit kaydı.</li>
+      <li><strong>Özel Haftalık Plan ve Antrenmanlar:</strong> Kullanıcının isteğe bağlı olarak özelleştirdiği haftalık antrenman günleri ve özel antrenman şablonları.</li>
+      <li><strong>Meydan Okumalar, Beceri Yolları ve Rekorlar:</strong> 7/14/30 günlük hedefler, beceri ilerlemesi ve egzersiz rekorları.</li>
+      <li><strong>Lisans Önbelleği:</strong> Google Play veya Apple App Store üzerinden edinilen Premium lisans durumunun yerel teyit kaydı.</li>
     </ul>
-    <p>Bu veriler BLS Digital'e ait harici bir sunucuya veya üçüncü kişilere gönderilmez; tamamen cihazınızın kontrolündedir.</p>
+    <p>Bu veriler BLS Digital'e ait harici bir sunucuya gönderilmez; tamamen cihazınızın kontrolündedir. Antrenman özet paylaşımı yalnızca kullanıcının kendi isteğiyle cihaz içinde oluşturduğu görseli işletim sisteminin paylaşım sayfasına aktarmasıyla gerçekleşir ve varsayılan olarak kişisel kimlik bilgisi içermez.</p>
 
     <h2>4. İnternet Erişimi ve Çevrimdışı Kullanım Sınırları</h2>
     <p><strong>Çevrimdışı Çalışabilen Çekirdek Özellikler:</strong> Egzersiz programları, sayaçlar, kinetik animasyonlar ve antrenman tamamlama akışları internet bağlantısı gerektirmeksizin çevrimdışı olarak çalıştırılabilir.</p>
-    <p><strong>İnternet Erişimi (<code>android.permission.INTERNET</code>):</strong> Uygulama, Google Play Faturalandırma lisans doğrulaması ve ücretsiz sürümde Google Mobile Ads (AdMob) reklam altyapısının çalışabilmesi için internet erişimini kullanır.</p>
+    <p><strong>Ağ Erişimi (Android <code>INTERNET</code> / iOS ağ erişimi):</strong> Uygulama, Google Play Faturalandırma / Apple StoreKit lisans doğrulaması ve ücretsiz sürümde Google Mobile Ads (AdMob) + Google UMP rıza altyapısının çalışabilmesi için internet erişimini kullanır.</p>
 
     <h2>5. Bildirimler ve İzinler</h2>
-    <p>Uygulama yalnızca kullanıcının açık tercihi doğrultusunda yerel egzersiz hatırlatıcısı göndermek amacıyla <code>POST_NOTIFICATIONS</code> iznini talep eder. Bildirimler cihazın yerel alarm zamanlayıcısı tarafından tetiklenir; harici bir anlık bildirim (push) sunucusu bulunmamaktadır. Bu izni istediğiniz an Profil ekranından veya cihaz ayarlarından kapatabilirsiniz.</p>
+    <p>Uygulama yalnızca kullanıcının açık tercihi doğrultusunda yerel egzersiz hatırlatıcısı göndermek amacıyla bildirim izni (Android <code>POST_NOTIFICATIONS</code> / iOS yerel bildirim izni) talep eder. Bildirimler cihazın yerel zamanlayıcısı tarafından tetiklenir; harici bir anlık bildirim (push) sunucusu bulunmamaktadır. Bu izni istediğiniz an Profil ekranından veya cihaz ayarlarından kapatabilirsiniz.</p>
 
     <h2>6. Üçüncü Taraf SDK Entegrasyonları ve Veri İşleme</h2>
-    <p>Uygulamada kullanılan üçüncü taraf Google kütüphaneleri, teknik gereklilikler ve Google gizlilik ilkeleri doğrultusunda veri işleyebilir:</p>
+    <p>Uygulamada kullanılan üçüncü taraf Google ve platform mağaza kütüphaneleri, teknik gereklilikler doğrultusunda veri işleyebilir:</p>
 
-    <h3>A. Google Mobile Ads (AdMob)</h3>
-    <p>Ücretsiz sürümde, antrenman tamamlandıktan sonra ana sayfaya dönüldüğünde (günde en fazla 1 kez sıklık sınırı ile) geçiş reklamı gösterilebilir. Aktif egzersiz sırasında reklam gösterilmez. AdMob SDK; sıklık sınırı, reklam sunumu ve sahtecilik önleme amacıyla Reklam Kimliğini (AAID), IP adresinden türetilen yaklaşık konumu, reklam etkileşimlerini ve SDK çökme teşhis günlüklerini işleyebilir.</p>
+    <h3>A. Google Mobile Ads (AdMob) ve iOS SKAdNetwork</h3>
+    <p>Ücretsiz sürümde, antrenman tamamlandıktan sonra ana sayfaya dönüldüğünde (günde en fazla 1 kez sıklık sınırı ile) geçiş reklamı gösterilebilir. Aktif egzersiz sırasında reklam gösterilmez. AdMob SDK; sıklık sınırı, reklam sunumu ve sahtecilik önleme amacıyla reklam tanımlayıcılarını (Android AAID / iOS <code>SKAdNetwork</code> uyumlu ilişkilendirme verileri), IP adresinden türetilen yaklaşık konumu, reklam etkileşimlerini ve SDK çökme teşhis günlüklerini işleyebilir.</p>
 
     <h3>B. Google Kullanıcı Mesajlaşma Platformu (UMP)</h3>
     <p>EEA ve Birleşik Krallık bölgelerindeki kullanıcılar için yürürlükteki mevzuat uyarınca rıza durumunu toplar ve yönetir. Kullanıcılar tercihlerini Profil ekranından diledikleri an güncelleyebilirler.</p>
 
-    <h3>C. Google Play Faturalandırma (In-App Billing)</h3>
-    <p>Movorit Premium aylık abonelik (<code>premium_subscription</code>) ve ömür boyu lisans (<code>premium_lifetime</code>) alımları Google Play aracılığıyla yönetilir. Satın alma belirteçleri lisans teyidi için Google Play servislerince işlenir. Finansal ödeme veya kart bilgileri geliştiriciye veya uygulamaya asla aktarılmaz.</p>
+    <h3>C. Mağaza Faturalandırması (Google Play Billing &amp; Apple StoreKit)</h3>
+    <p>Movorit Premium aylık abonelik (<code>premium_subscription</code>), yıllık abonelik (Android temel plan <code>annual</code> / iOS SKU <code>premium_annual</code>) ve ömür boyu lisans (<code>premium_lifetime</code>) alımları Google Play veya Apple App Store aracılığıyla yönetilir. Satın alma fiş/belirteçleri lisans teyidi için ilgili mağaza servislerince işlenir. Finansal ödeme veya kart bilgileri geliştiriciye veya uygulamaya asla aktarılmaz.</p>
 
     <h3>D. Movorit Premium (Reklamsız Deneyim)</h3>
     <p>Premium lisans sahibi kullanıcılar için AdMob reklam çağrıları tamamen durdurulur ve uygulama %100 reklamsız çalışır.</p>
